@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calculadora de Médias</h1>
+        <h2>Pasme: a sua calculadora que calcula!</h2>
+    </header>
+
+    <main>
+        <section class="calculator-section">
+            <div class="insert-grades-div">
+                <div class="label-input-grades">
+                    <label for="grade" class="grade-label">Nota:</label>
+                    <input type="text" name="grade" id="grade-input">
+                </div>
+                <button id="grade-add-btn">ADICIONAR</button>
+            </div>
+            <!-- As notas serão inseridas na div abaixo -->
+            <div id="history"></div>
+            <div class="average-div">
+                <button id="average-btn">CALCULAR MÉDIA</button>
+                <p class="average-text">A média é...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
